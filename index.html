@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEV.STUDIO — Разработка сайтов под ключ | Барнаул</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cyber-grid"></div>
+  <div class="ambient-glow"></div>
+  <canvas id="bg-3d"></canvas>
+
+  <!-- Шапка -->
+  <header class="header ui-reveal">
+    <div class="container header-inner">
+      <a href="#top" class="logo">DEV<span>.STUDIO</span></a>
+      <nav class="nav" id="navMenu">
+        <a href="#works">Проекты</a>
+        <a href="#skills">Форматы</a>
+        <a href="#process">Этапы</a>
+        <a href="#contact">Контакты</a>
+        <button type="button" class="nav-btn open-modal" data-topic="Расчёт стоимости сайта">Обсудить проект</button>
+      </nav>
+      <button class="burger" id="burgerBtn" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content ui-reveal">
+          <div class="badge">[ БАРНАУЛ • ВЕБ-РАЗРАБОТКА ПОД КЛЮЧ ]</div>
+          <h1>Сайты, которые <span class="neon-shimmer">выделяют бизнес</span> и приносят заявки</h1>
+          <p class="hero-sub">
+            Создаю сайты любого формата под ваш запрос: от быстрых посадочных страниц до многостраничных проектов с 3D-графикой, приёмом заявок в мессенджеры и онлайн-прайсами.
+          </p>
+          <div class="hero-actions">
+            <a href="#works" class="btn-primary">Смотреть проекты →</a>
+            <button type="button" class="btn-ghost open-modal" data-topic="Индивидуальный расчёт проекта">Обсудить задачу</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <b>3+</b>
+              <span>живых проекта</span>
+            </div>
+            <div class="stat">
+              <b>от 2 дн.</b>
+              <span>срок запуска</span>
+            </div>
+            <div class="stat">
+              <b>0 ₽</b>
+              <span>за хостинг и SSL</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual"></div>
+      </div>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee ui-reveal">
+      <div class="marquee-track">
+        <span>ЛЕНДИНГИ ПОД КЛЮЧ</span><i>•</i>
+        <span>МНОГОСТРАНИЧНЫЕ САЙТЫ</span><i>•</i>
+        <span>3D И АНИМАЦИИ</span><i>•</i>
+        <span>ЗАЯВКИ В TELEGRAM И WHATSAPP</span><i>•</i>
+        <span>ПРАЙС ЧЕРЕЗ GOOGLE ТАБЛИЦЫ</span><i>•</i>
+        <span>ЯНДЕКС.КАРТЫ</span><i>•</i>
+        <span>ЛЕНДИНГИ ПОД КЛЮЧ</span><i>•</i>
+        <span>МНОГОСТРАНИЧНЫЕ САЙТЫ</span><i>•</i>
+        <span>3D И АНИМАЦИИ</span><i>•</i>
+        <span>ЗАЯВКИ В TELEGRAM И WHATSAPP</span><i>•</i>
+        <span>ПРАЙС ЧЕРЕЗ GOOGLE ТАБЛИЦЫ</span><i>•</i>
+        <span>ЯНДЕКС.КАРТЫ</span><i>•</i>
+      </div>
+    </div>
+
+    <!-- Раздел 1: Портфолио -->
+    <section class="section" id="works">
+      <div class="container">
+        <span class="badge scroll-item from-bottom">// 01 • ПОРТФОЛИО</span>
+        <h2 class="section-title scroll-item from-bottom">Реализованные проекты</h2>
+        <p class="section-sub scroll-item from-bottom">Каждый сайт адаптирован под смартфоны и ПК, загружается за доли секунды и решает задачи бизнеса.</p>
+
+        <div class="works-grid">
+          <!-- Проект 1 -->
+          <article class="work-card scroll-item from-bottom">
+            <div class="work-preview">
+              <img src="https://github.io" alt="CYBERPULSE Киберарена">
+              <span class="work-tag">6 СТРАНИЦ • GOOGLE SHEETS • TG API</span>
+            </div>
+            <div class="work-body">
+              <h3>CYBERPULSE — Киберарена</h3>
+              <p>Многостраничный сайт сети клубов в Барнауле: калькулятор сессии, синхронизация тарифов с Google Таблицами, карточки залов и отправка брони в Telegram.</p>
+              <div class="work-actions">
+                <a href="https://github.io" target="_blank" rel="noopener" class="btn-primary btn-sm">Открыть сайт ↗</a>
+                <button type="button" class="btn-ghost btn-sm open-modal" data-topic="Хочу сайт уровня CYBERPULSE">Хочу похожий</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Проект 2 -->
+          <article class="work-card scroll-item from-bottom">
+            <div class="work-preview">
+              <img src="https://github.io" alt="AvtoAD Автосервис">
+              <span class="work-tag">9 СТРАНИЦ • ПОИСК УСЛУГ • КАРТЫ</span>
+            </div>
+            <div class="work-body">
+              <h3>AvtoAD — Автосервис в Барнауле</h3>
+              <p>Корпоративный сайт СТО с каталогом из 12 услуг, живым поиском по работам, интерактивной картой проезда и онлайн-записью на диагностику.</p>
+              <div class="work-actions">
+                <a href="https://github.io" target="_blank" rel="noopener" class="btn-primary btn-sm">Открыть сайт ↗</a>
+                <button type="button" class="btn-ghost btn-sm open-modal" data-topic="Хочу сайт уровня AvtoAD">Хочу похожий</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Проект 3 -->
+          <article class="work-card scroll-item from-bottom">
+<div class="work-preview">
+  <img src="" alt="Тайга Кофе">
+  <span class="work-tag">МНОГОСТРАНИЧНЫЙ • МЕНЮ • АДАПТИВ</span>
+</div>
+
+            <div class="work-body">
+              <h3>Тайга Кофе — Спешелти-кофейня</h3>
+              <p>Атмосферный сайт кофейни в центре Барнаула с разделом меню, историей бренда, оптимизированной графикой и удобной навигацией с телефона.</p>
+              <div class="work-actions">
+                <a href="https://pages.dev" target="_blank" rel="noopener" class="btn-primary btn-sm">Открыть сайт ↗</a>
+                <button type="button" class="btn-ghost btn-sm open-modal" data-topic="Хочу сайт уровня Тайга Кофе">Хочу похожий</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Раздел 2: Форматы сайтов -->
+    <section class="section" id="skills">
+      <div class="container">
+        <span class="badge scroll-item from-bottom">// 02 • ЧТО Я УМЕЮ</span>
+        <h2 class="section-title scroll-item from-bottom">Форматы и возможности</h2>
+        <div class="skills-grid">
+          <div class="skill-card scroll-item from-left">
+            <span class="card-num">01</span>
+            <h3>Посадочные страницы (Лендинги)</h3>
+            <p>Продающие одностраничные сайты под конкретную услугу или запуск рекламы. Высокая скорость загрузки и фокус на заявках.</p>
+          </div>
+          <div class="skill-card scroll-item from-right">
+            <span class="card-num">02</span>
+            <h3>Многостраничные сайты компаний</h3>
+            <p>Полноценные сайты с каталогом услуг, филиалами, живым поиском, фильтрами и отдельными страницами под каждое направление.</p>
+          </div>
+          <div class="skill-card scroll-item from-left">
+            <span class="card-num">03</span>
+            <h3>Сайты с 3D и вау-анимациями</h3>
+            <p>Интерактивные 3D-сцены, плавный скролл и современный визуал, который сразу выделяет ваш бизнес среди конкурентов.</p>
+          </div>
+          <div class="skill-card scroll-item from-right">
+            <span class="card-num">04</span>
+            <h3>Умные интеграции без переплат</h3>
+            <p>Заявки в Telegram или WhatsApp, смена цен через Google Таблицы без программирования, Яндекс.Карты и бесплатный хостинг с SSL.</p>
+          </div>
+        </div>
+
+        <div class="custom-banner scroll-item from-bottom">
+          <div>
+            <h3>Нужен нестандартный сайт под ваш запрос?</h3>
+            <p>Подберу структуру, дизайн и функции индивидуально под специфику вашей ниши — от локального сервиса до онлайн-витрины.</p>
+          </div>
+          <button type="button" class="btn-primary open-modal" data-topic="Нестандартный проект под запрос">Обсудить запрос →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел 3: Этапы работы и стоимость -->
+    <section class="section" id="process">
+      <div class="container">
+        <span class="badge scroll-item from-bottom">// 03 • ПРОЗРАЧНЫЙ ПРОЦЕСС</span>
+        <h2 class="section-title scroll-item from-bottom">Как строится работа и цена</h2>
+        <div class="process-grid">
+          <div class="step-card scroll-item from-bottom">
+            <span class="card-num">ШАГ 01</span>
+            <h3>Короткий бриф</h3>
+            <p>Задаю 5–7 точных вопросов о вашем бизнесе, чтобы понять задачу без сложных технических терминов.</p>
+          </div>
+          <div class="step-card scroll-item from-bottom">
+            <span class="card-num">ШАГ 02</span>
+            <h3>Прототип первого экрана</h3>
+            <p>Показываю визуальную концепцию и живой макет первого экрана до основного этапа сборки, чтобы вы видели результат заранее.</p>
+          </div>
+          <div class="step-card scroll-item from-bottom">
+            <span class="card-num">ШАГ 03</span>
+            <h3>Сборка и интеграции</h3>
+            <p>Верстаю все страницы под ПК и смартфоны, подключаю приём заявок, карты, прайс-таблицы и проверяю каждую кнопку.</p>
+          </div>
+          <div class="step-card scroll-item from-bottom">
+            <span class="card-num">ШАГ 04</span>
+            <h3>Запуск и передача</h3>
+            <p>После согласования переношу готовый сайт на ваш аккаунт, привязываю домен и передаю понятную памятку по управлению.</p>
+          </div>
+        </div>
+
+        <div class="price-note scroll-item from-bottom">
+          <span class="badge">[ ЧЕСТНЫЙ РАСЧЁТ ]</span>
+          <p><strong>Стоимость зависит от объёма и задач проекта:</strong> обсуждаем ваш запрос, фиксируем список страниц и функций, и только после этого называю точную итоговую цену без скрытых доплат.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел 4: Контакты и форма -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info scroll-item from-left">
+          <span class="badge">// 04 • СВЯЗЬ СО МНОЙ</span>
+          <h2>Готовы обсудить ваш будущий сайт?</h2>
+          <p>Оставьте контакт и выберите, где вам удобнее получить ответ — в Telegram, WhatsApp или по телефону. Если мессенджера нет, просто укажите номер.</p>
+          <div class="direct-links">
+            <a href="#" class="direct-card js-tg-link" target="_blank" rel="noopener">
+              <span class="card-num">TELEGRAM</span>
+              <b>Написать в Telegram ↗</b>
+            </a>
+            <a href="#" class="direct-card js-tel-link">
+              <span class="card-num">ТЕЛЕФОН / WHATSAPP</span>
+              <b class="js-tel-text">Показать номер</b>
+            </a>
+          </div>
+        </div>
+
+        <form class="lead-form scroll-item from-right" data-form="main">
+          <h3>Оставить заявку на расчёт</h3>
+          <div class="channel-picker">
+            <span>Где удобнее ответить:</span>
+            <div class="channel-btns">
+              <button type="button" class="ch-btn active" data-channel="Telegram">Telegram</button>
+              <button type="button" class="ch-btn" data-channel="WhatsApp">WhatsApp</button>
+              <button type="button" class="ch-btn" data-channel="Звонок / SMS">Звонок / SMS</button>
+            </div>
+          </div>
+          <input type="hidden" name="channel" value="Telegram">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="text" name="contact" class="js-contact-input" placeholder="Ваш @username или номер телефона" required>
+          <textarea name="task" rows="3" placeholder="Какой сайт нужен (ниша, примеры, пожелания)"></textarea>
+          <label class="legal-check">
+            <input type="checkbox" required checked>
+            <span>Согласен на обработку персональных данных в соответствии с <button type="button" class="link-inline open-legal">Политикой конфиденциальности</button> (152-ФЗ)</span>
+          </label>
+          <button type="submit" class="btn-primary w-full">Отправить заявку →</button>
+          <div class="form-status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="logo">DEV<span>.STUDIO</span></a>
+        <p class="footer-note">Частная веб-разработка под ключ • Барнаул • 2026</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="link-inline open-legal">Политика конфиденциальности и условия</button>
+        <a href="#" class="js-tg-link" target="_blank" rel="noopener">Telegram</a>
+        <a href="#" class="js-tel-link">Позвонить</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно заявки -->
+  <div class="modal" id="orderModal" aria-hidden="true">
+    <div class="modal-backdrop close-modal"></div>
+    <div class="modal-box">
+      <button type="button" class="modal-close close-modal" aria-label="Закрыть">✕</button>
+      <span class="badge">[ БЫСТРЫЙ ЗАПРОС ]</span>
+      <h3 id="modalTitle">Обсудить проект</h3>
+      <form class="lead-form modal-form" data-form="modal">
+        <input type="hidden" name="topic" id="modalTopicInput" value="Общий запрос">
+        <div class="channel-picker">
+          <span>Где удобнее ответить:</span>
+          <div class="channel-btns">
+            <button type="button" class="ch-btn active" data-channel="Telegram">Telegram</button>
+            <button type="button" class="ch-btn" data-channel="WhatsApp">WhatsApp</button>
+            <button type="button" class="ch-btn" data-channel="Звонок / SMS">Звонок / SMS</button>
+          </div>
+        </div>
+        <input type="hidden" name="channel" value="Telegram">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="text" name="contact" class="js-contact-input" placeholder="Ваш @username или номер телефона" required>
+        <textarea name="task" rows="2" placeholder="Кратко опишите задачу (необязательно)"></textarea>
+        <label class="legal-check">
+          <input type="checkbox" required checked>
+          <span>Согласен на обработку данных по <button type="button" class="link-inline open-legal">Политике конфиденциальности</button> (152-ФЗ)</span>
+        </label>
+        <button type="submit" class="btn-primary w-full">Отправить заявку →</button>
+        <div class="form-status"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Модальное окно юридической информации -->
+  <div class="modal" id="legalModal" aria-hidden="true">
+    <div class="modal-backdrop close-legal"></div>
+    <div class="modal-box legal-box">
+      <button type="button" class="modal-close close-legal" aria-label="Закрыть">✕</button>
+      <span class="badge">[ ЮРИДИЧЕСКАЯ ИНФОРМАЦИЯ • 152-ФЗ ]</span>
+      <h3>Политика конфиденциальности и порядок работы</h3>
+      <div class="legal-text">
+        <p><strong>1. Обработка персональных данных:</strong> Отправляя заявку через формы на сайте DEV.STUDIO, пользователь даёт согласие на обработку указанных контактных данных (имя, номер телефона, никнейм в мессенджере) исключительно для связи, консультации и расчёта стоимости разработки сайта в соответствии с ФЗ №152-ФЗ «О персональных данных».</p>
+        <p><strong>2. Конфиденциальность:</strong> Контактные данные не передаются третьим лицам, не используются для рекламных рассылок и удаляются по первому требованию пользователя.</p>
+        <p><strong>3. Информация на сайте:</strong> Материалы и примеры работ на сайте носят информационный характер и не являются публичной офертой (ст. 437 ГК РФ). Точная стоимость и сроки фиксируются индивидуально после согласования технического задания.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
